@@ -4,7 +4,7 @@ This document is recording the story about my progress of modulizing the android
 1. At first, please regist a bitbucket account and create the repository you want to use.
 2. connect with your local repository.
 
-  > *** Note: You need use ssh to authenticate your bitbucket. ***
+  > **_Note: You need use ssh to authenticate your bitbucket._**
 
   > If you don't know how to setup ssh, please see [here](https://confluence.atlassian.com/bitbucket/set-up-ssh-for-git-728138079.html).
 
@@ -15,7 +15,7 @@ This document is recording the story about my progress of modulizing the android
     apply from: 'https://raw.githubusercontent.com/JeroenMols/GitAsMaven/master/publish-bitbucket.gradle'
     ```
 
-   > *** Note: You can see this .gradle file in your browser by the url. ***
+   > **_Note: You can see this .gradle file in your browser by the url._**
 
 4. Create a gradle.properties file within your library folder with the following parameters:
 
@@ -41,7 +41,7 @@ This document is recording the story about my progress of modulizing the android
     ./gradlew uploadArchives
     ```
 
-    > *** Note: This command can be run in the git-bash or in the Android Studio's terminal. (recommend git-bash). ***
+    > **_Note: This command can be run in the git-bash or in the Android Studio's terminal. (recommend git-bash)._**
 
 7. You can add the following code to your project.gradle file:
 
@@ -59,7 +59,7 @@ This document is recording the story about my progress of modulizing the android
   ```
 
   > Note: You have to provide a username and password as you are connecting to a private repository.
-  >> ** Important **
+  >> **Important**
   >>
   >> Make sure not to put your username and password directly into the build.gradle file! That would be a major security risk. Instead have a look at this blogpost to learn how to securely provide a username and password.
 
@@ -73,15 +73,15 @@ This document is recording the story about my progress of modulizing the android
 
 ___
 
-> ** Q&A: **
-> 1. If there is any error when you run the gradle, please use the `--info` to debug
->   Like:
+> **Q&A:**
+> 1. If there is any error when you run the gradle, please use the `--info` to debug, like:
 >
 >   ```
 >   ./gradlew --info uploadArchives
 >   ```
 >
-> 2. If you find * wagon-git * always fail to push your library to bitbucket, please go to the temp directory and push your library to bitbucket manually.
+> 2. If you find **wagon-git** always fail to push your library to bitbucket, please go to the temp directory and push your library to bitbucket manually.
+>
 >> The folder path (Windows): `C:\Users\{username}\AppData\Local\Temp`
 >>
 >> (The absolute path can be found in the debug log)
