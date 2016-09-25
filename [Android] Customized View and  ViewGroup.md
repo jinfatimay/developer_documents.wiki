@@ -13,6 +13,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
     }
     ```
   2. Then, you must implement the necessary constructor and methods.
+  
     ```java
     public MyView extends View {
       /** If you do not use this view in the xml file, this construcor is enough. **/
