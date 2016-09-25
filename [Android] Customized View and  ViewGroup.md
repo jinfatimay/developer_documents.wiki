@@ -13,7 +13,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
     }
     ```
   2. Then, you must implement the necessary constructor and methods.
-  
+
     ```java
     public MyView extends View {
       /** If you do not use this view in the xml file, this construcor is enough. **/
@@ -44,6 +44,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
     >> **_Important: You must be careful to prevent the recursive redraw when you call `invalidate()`_**
 
 - **Customized ViewGroup**
+
 There are two different ways to customize ViewGroup: **initialize with layout** or **initialize programmatically**.
 The first way is very easy to construct (write the xml code and you even are able to see the preview), but it cannot easy to control the child compoennts' position precisely. And the second way is in contrast with the first way. It is easy to control the child components' position, but you have to add all of children programmatically by yourself. Please choose the better way depending on your use case.
 
