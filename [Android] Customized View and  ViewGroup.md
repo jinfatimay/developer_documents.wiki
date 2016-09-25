@@ -45,8 +45,8 @@ We will introduce how to customize a view and viewgroup in the folloing part.
 
 - **Customized ViewGroup**
 
-There are two different ways to customize ViewGroup: **initialize with layout** or **initialize programmatically**.
-The first way is very easy to construct (write the xml code and you even are able to see the preview), but it cannot easy to control the child compoennts' position precisely. And the second way is in contrast with the first way. It is easy to control the child components' position, but you have to add all of children programmatically by yourself. Please choose the better way depending on your use case.
+  There are two different ways to customize ViewGroup: **initialize with layout** or **initialize programmatically**.
+  The first way is very easy to construct (write the xml code and you even are able to see the preview), but it cannot easy to control the child compoennts' position precisely. And the second way is in contrast with the first way. It is easy to control the child components' position, but you have to add all of children programmatically by yourself. Please choose the better way depending on your use case.
 
   - **Initailize with layout**
     1. You can create your own layout file in the /layout resources directory.
