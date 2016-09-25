@@ -51,6 +51,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
   - **Initailize with layout**
     1. You can create your own layout file in the /layout resources directory.
     2. Add the following class extends any Layout, inflate your layout file and add it as your child.
+
       ```java
       public class MyViewGroup extends LinearLayout {
         public MyViewGroup(Context context){
@@ -69,6 +70,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
       }
       ```
     2. Add the necessary constructor and methods:
+
       ```java
       public class MyViewGroup extends ViewGroup {
         /** constructor **/
@@ -95,6 +97,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
         }
       }
       ```
+
     > Note: if you want refresh(redraw) a viewgroup, please call `requestLayout()`
       >> **_Important: You must be careful to prevent the recursive redraw when you call `requestLayout()`_**
   - **Finally, you can use your View/ViewGroup in xml file or programmatically.**
@@ -111,6 +114,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
         </package_name.MyViewGroup>
       ```
     - Programmatically:
+
       ```java
       MyViewGroup myViewGroup = new MyViewGroup(context, attributeSet);
       parent.addView(myViewGroup);
